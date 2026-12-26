@@ -12,7 +12,7 @@ Inspiration for some of the machine learning models was taken from the OKCupid p
 - Present work in a clear, understandable and professional format
 
 #### Contents:
-The complete project is available in the Jupyter notebook 'machine-learning-portfolio-project.ipynb'. The final presentation is available in the 'OKCupid – Machine Learning Analysis.pptx' PowerPoint file. Downloading the file may be necessary for viewing.
+The complete project is available in the Jupyter notebook ['machine-learning-portfolio-project.ipynb'](https://github.com/FaatimahMajothi98/OKCupid-Machine-Learning-Portfolio-Project/blob/main/OKCupid-Date-A-Scientist-Starter/machine-learning-portfolio-project.ipynb). The final presentation is available in the ['OKCupid – Machine Learning Analysis.pptx'](https://github.com/FaatimahMajothi98/OKCupid-Machine-Learning-Portfolio-Project/blob/main/OKCupid-Date-A-Scientist-Starter/OKCupid%20%E2%80%93%20Machine%20Learning%20Analysis.pptx) PowerPoint file. Downloading the file may be necessary for viewing.
 
 All of the core project details can be found in the Jupyter notebook, and any feedback or suggestions would be greatly appreciated.
 
